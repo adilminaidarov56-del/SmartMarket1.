@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartMarket - Интернет-магазин</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f6fb;
+  color:#222;
+}
+header {
+  background:#172554;
+  color:white;
+  padding:25px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header h1 {margin:0;color:#60a5fa}
+nav a {
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+.hero {
+  text-align:center;
+  padding:65px 20px;
+  background:linear-gradient(120deg,#1d4ed8,#38bdf8);
+  color:white;
+}
+.hero h2 {font-size:36px}
+.products {
+  padding:35px 8%;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.card {
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 3px 12px #ddd;
+}
+.card img {
+  width:100%;
+  height:170px;
+  object-fit:contain;
+}
+.price {color:#2563eb;font-size:23px;font-weight:bold}
+button {
+  background:#2563eb;
+  color:white;
+  border:0;
+  padding:12px 25px;
+  border-radius:8px;
+  cursor:pointer;
+}
+footer {
+  text-align:center;
+  background:#172554;
+  color:white;
+  padding:25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SmartMarket</h1>
+<nav>
+<a href="#">Главная</a>
+<a href="#products">Товары</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Добро пожаловать в SmartMarket!</h2>
+<p>Интернет-магазин электроники с системой рекомендаций</p>
+<button onclick="document.getElementById('products').scrollIntoView()">Смотреть товары</button>
+</section>
+
+<h2 style="text-align:center;margin-top:35px">Популярные товары</h2>
+
+<section class="products" id="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Смартфон">
+<h3>Смартфон</h3>
+<p>Современный смартфон</p>
+<p class="price">150 000 ₸</p>
+<button onclick="alert('Товар добавлен в корзину!')">Купить</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Ноутбук">
+<h3>Ноутбук</h3>
+<p>Мощный ноутбук</p>
+<p class="price">350 000 ₸</p>
+<button onclick="alert('Товар добавлен в корзину!')">Купить</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Наушники">
+<h3>Наушники</h3>
+<p>Беспроводные наушники</p>
+<p class="price">35 000 ₸</p>
+<button onclick="alert('Товар добавлен в корзину!')">Купить</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Часы">
+<h3>Смарт-часы</h3>
+<p>Умные часы</p>
+<p class="price">45 000 ₸</p>
+<button onclick="alert('Товар добавлен в корзину!')">Купить</button>
+</div>
+
+</section>
+
+<footer id="contacts">
+<h3>SmartMarket</h3>
+<p>Интернет-магазин электроники</p>
+<p>Выполнил: Минайдаров Адил | Группа ЕТ-03</p>
+</footer>
+
+</body>
+</html>
